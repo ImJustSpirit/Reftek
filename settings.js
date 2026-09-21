@@ -16,7 +16,7 @@ const characters = [
 	// To use a text title, put "t" as the first value and your desired title as the second.
 	// To use an image title, put "i" as the first value and the path to the image as the second.
 	// If you don't want to use a title, put the first value as "n".
-	// const title = ["i", "images/logo.svg"]
+	// const title = ["i", "https://copyparty.JustSpirit.dev/Public/Reftek/logo.svg"]
 
 	// ANGLES
 	// Display name first, file path second.
@@ -39,8 +39,8 @@ const characters = [
 	{
 		title: ["t", "Spirit"],
 		angles: [
-			["Forest Walking (BlueSunfish)", "images/bfForestChar.png"],
-			["Relaxing in the Tavern (BlueSunfish)", "images/bfTavernChar.png"]
+			["Forest Walking (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfForestChar.png"],
+			["Relaxing in the Tavern (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfTavernChar.png"]
 		],
 		angleToggles: [
 			"Character",
@@ -57,8 +57,11 @@ const characters = [
 			["Birthday", "02/02"],
 			["Height", "184cm"],
 			["Gender", "Male (he/him)"],
+
 			["Extras", "h"],
 			["Pinterest Board", "https://pin.it/iTCcUO1oE"],
+			["Playlist", "https://open.spotify.com/playlist/4cgUQeUmxqwmY4ttJ59GqF"],
+
 			["Artists", "h"],
 			["BlueSunfish", "https://bluesunfish.carrd.co"]
 		],
@@ -68,18 +71,18 @@ const characters = [
 	{
 		title: ["t", "Zeuzera"],
 		angles: [
-			["Zeuzera Falling (BlueSunfish)", "images/bfZeuzeraFallA.png"],
-			["Zeuzera Falling Unused (BlueSunfish)", "images/bfZeuzeraFallB.png"]
+			["Zeuzera Falling (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraFall.png"],
+			["Zeuzera Tree (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraTree.png"]
 		],
 		angleToggles: [
 			"Full",
 			"Sketch"
 		],
 		outfits: [
-			["Part 1 - Full Outfit (BlueSunfish)", "images/bfZeuzeraConceptP1FullOutfit.png"],
-			["Part 1 - No Scarf (BlueSunfish)", "images/bfZeuzeraConceptP1NoScarf.png"],
-			["Part 1 - No Cloak (BlueSunfish)", "images/bfZeuzeraConceptP1NoCloak.png"],
-			["Part 1 - Cloak Design (BlueSunfish)", "images/bfZeuzeraCloakDesign.png"]
+			["Part 1 - Full Outfit (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1FullOutfit.png"],
+			["Part 1 - No Scarf (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1NoScarf.png"],
+			["Part 1 - No Cloak (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1NoCloak.png"],
+			["Part 1 - Cloak Design (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraCloakDesign.png"]
 		],
 		info: [
 			["Character Details", "h"],
@@ -89,8 +92,11 @@ const characters = [
 			["Race", "Mottlefolk"],
 			["Height", "50cm"],
 			["Gender", "Male (he/him)"],
+
 			["Extras", "h"],
 			["Pinterest Board", "https://pin.it/nv0Y5Np1X"],
+			["Playlist", "https://open.spotify.com/playlist/2C73i71ZL5NiNXsBFohWCO"],
+
 			["Artists", "h"],
 			["BlueSunfish", "https://bluesunfish.carrd.co"]
 		],
@@ -118,7 +124,7 @@ const characters = [
 	{
 		title: ["t", "Lyra"],
 		angles: [
-			["Before the Story (KazuoNT)", "images/kzLyra.png"]
+			["Before the Story (KazuoNT)", "https://copyparty.JustSpirit.dev/Public/Reftek/kzLyra.png"]
 		],
 		angleToggles: [
 			"Full",
@@ -133,8 +139,12 @@ const characters = [
 			["Birthday", "29/08"],
 			["Height", "165cm"],
 			["Gender", "Female (she/her)"],
+
 			["Extras", "h"],
 			["VSona", "https://vsona.co/lyra-arnwood"],
+			["Playlist", "https://open.spotify.com/playlist/2mnCw9vonVQEFctKxTomE4"],
+			["AO3", "https://archiveofourown.org/works/70562936"]
+
 			["Artists", "h"],
 			["KazuoNT", "https://vgen.co/KazuoNT"]
 		],
@@ -147,7 +157,7 @@ const characters = [
 	{
 		title: ["t", "Haris"],
 		angles: [
-			["Haris (NoahEvergreen)", "images/egHaris.png"]
+			["Haris (NoahEvergreen)", "https://copyparty.JustSpirit.dev/Public/Reftek/egHaris.png"]
 		],
 		angleToggles: [
 		],
@@ -161,6 +171,10 @@ const characters = [
 			["Race", "Half-Zombie"],
 			["Height", "174cm"],
 			["Gender", "Male (he/him)"],
+
+			["Extras", "h"],
+			["Playlist", "https://open.spotify.com/playlist/35Lr1HCcI2w0sTCEk6deaC"],
+
 			["Artists", "h"],
 			["NoahEvergreen", "https://www.youtube.com/@noahevergreen"]
 		],
@@ -170,8 +184,8 @@ const characters = [
 	{
 		title: ["t", "Shpeele"],
 		angles: [
-			["Shpeele Munch (AthyDrawz)", "images/atShpeele.png"],
-			["Shpeele Pose (Noqueno)", "images/nqShpeele.png"]
+			["Shpeele Munch (AthyDrawz)", "https://copyparty.JustSpirit.dev/Public/Reftek/atShpeele.png"],
+			["Shpeele Pose (Noqueno)", "https://copyparty.JustSpirit.dev/Public/Reftek/nqShpeele.png"]
 		],
 		angleToggles: [
 			"Full",
@@ -187,6 +201,10 @@ const characters = [
 			["Race", "Hitsujimimi"],
 			["Height", "148cm"],
 			["Gender", "Female (she/her)"],
+
+			["Extras", "h"],
+			["Playlist", "https://open.spotify.com/playlist/6BUwgsd4rOJMUDlsivw32k"],
+
 			["Artists", "h"],
 			["AthyDrawz", "https://x.com/AthyDrawz"],
 			["Noqueno", "https://x.com/siquesis"]
