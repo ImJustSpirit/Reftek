@@ -36,11 +36,12 @@ const characters = [
 	// COLORS 
 	// HEX code first, use case second, and optionally, the outfit third.
 	// For headings, Put the heading text as the first value and then put "h" as the second.
+// Spirit
 	{
 		title: ["t", "Spirit"],
 		angles: [
-			["Forest Walking (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfForestChar.png"],
-			["Relaxing in the Tavern (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfTavernChar.png"]
+			["Forest Walking (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfForestChar.webp"],
+			["Relaxing in the Tavern (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfTavernChar.webp"]
 		],
 		angleToggles: [
 			"Character",
@@ -48,90 +49,207 @@ const characters = [
 			"Final",
 			"Sketch",
 		],
-		outfits: [
-		],
+		outfits: [],
 		info: [
 			["Character Details", "h"],
 			["Name", "Spirit"],
 			["Age", "20"],
 			["Birthday", "02/02"],
+			["Race", "Human"],
 			["Height", "184cm"],
 			["Gender", "Male (he/him)"],
+
+			["Artists", "h"],
+			["BlueSunfish", "https://bluesunfish.carrd.co"],
 
 			["Extras", "h"],
 			["Pinterest Board", "https://pin.it/iTCcUO1oE"],
 			["Playlist", "https://open.spotify.com/playlist/4cgUQeUmxqwmY4ttJ59GqF"],
 
-			["Artists", "h"],
-			["BlueSunfish", "https://bluesunfish.carrd.co"]
+			["Appears in", "h"],
+			["YouTube", "https://youtube.com/@ImJustSpirit"],
+			["Twitch", "https://twitch.tv/ImJustSpirit"],
+
+			["About", "h"],
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
 		],
 		colors: [
 		],
 	},
+// Zeuzera
 	{
 		title: ["t", "Zeuzera"],
 		angles: [
-			["Zeuzera Falling (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraFall.png"],
-			["Zeuzera Tree (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraTree.png"]
+			["Zeuzera Falling (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraFall.webp"],
+			["Zeuzera Tree (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraTree.webp"],
+			["Zeuzera Headshot (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraHeadshot.webp"]
 		],
 		angleToggles: [
 			"Full",
 			"Sketch"
 		],
 		outfits: [
-			["Part 1 - Full Outfit (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1FullOutfit.png"],
-			["Part 1 - No Scarf (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1NoScarf.png"],
-			["Part 1 - No Cloak (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1NoCloak.png"],
-			["Part 1 - Cloak Design (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraCloakDesign.png"]
+			["Part 1 - Full Outfit (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1FullOutfit.webp"],
+			["Part 1 - No Scarf (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1NoScarf.webp"],
+			["Part 1 - No Cloak (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1NoCloak.webp"],
+			["Part 2 - Full Outfit (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP2FullOutfit.webp"],
+			["Part 2 - No Scarf (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP2NoScarf.webp"],
+			["Cloak Design (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraCloakDesign.webp"],
+			["Wing Design (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraWingDesign.webp"]
 		],
 		info: [
 			["Character Details", "h"],
 			["Name", "Zeuzera"],
-			["Age", "19"],
+			["Age", "20"],
 			["Birthday", "??/??"],
 			["Race", "Mottlefolk"],
 			["Height", "50cm"],
 			["Gender", "Male (he/him)"],
 
+			["Artists", "h"],
+			["BlueSunfish", "https://bluesunfish.carrd.co"],
+
 			["Extras", "h"],
 			["Pinterest Board", "https://pin.it/nv0Y5Np1X"],
 			["Playlist", "https://open.spotify.com/playlist/2C73i71ZL5NiNXsBFohWCO"],
 
-			["Artists", "h"],
-			["BlueSunfish", "https://bluesunfish.carrd.co"]
+			["Appears in", "h"],
+			["Fragments SMP", "https://www.youtube.com/playlist?list=PLvvSNqZrm3ls8RWb0IAV-mwRMQxFCy__K"],
+
+			["About", "h"],
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
 		],
 		colors: [
-			["", "<===== Body =====>"],
-			["FFF1E9", "Skin"],
-			["8CBCFF", "Eyes"],
-			["5B4544", "Hair"],
-			["D2CACA", "Hair Whites"],
-			["", "<===== Clothes =====>"],
-			["555F7A", "Scarf"],
-			["FFFFFF", "Shirt"],
-			["4A3A3A", "Shorts"],
-			["262939", "Leggings"],
-			["4A3A3A", "Boots"],
-			["D2CACA", "Boot Fur"],
-			["", "<===== Cloak =====>"],
-			["9D8177", "Cloak"],
-			["5B4544", "Cloak Dark"],
-			["D2CACA", "Cloak Light"],
-			["555F7A", "Cloak Blue"],
-			["383232", "Cloak Black"],
+			["", "<===== Body =====>", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["FFF1E9", "Skin", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["8CBCFF", "Eyes", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["5B4544", "Hair", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["D2CACA", "Hair Whites", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["", "<===== Clothes =====>", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["555F7A", "Scarf", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)"
+			]],
+			["FFFFFF", "Shirt", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)"
+			]],
+			["4A3A3A", "Shorts", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)"
+			]],
+			["262939", "Leggings", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)"
+			]],
+			["4A3A3A", "Boots", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["D2CACA", "Boot Fur", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["", "<===== Cloak/Wings =====>", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Cloak Design (BlueSunfish)",
+				"Wing Design (BlueSunfish)"
+			]],
+			["9D8177", "Brown", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Cloak Design (BlueSunfish)",
+				"Wing Design (BlueSunfish)"
+			]],
+			["5B4544", "Dark Brown", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Cloak Design (BlueSunfish)",
+				"Wing Design (BlueSunfish)"
+			]],
+			["D2CACA", "Light", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Cloak Design (BlueSunfish)",
+				"Wing Design (BlueSunfish)"
+			]],
+			["555F7A", "Blue", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Cloak Design (BlueSunfish)",
+				"Wing Design (BlueSunfish)"
+			]],
+			["383232", "Black", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 1 - No Scarf (BlueSunfish)",
+				"Part 1 - No Cloak (BlueSunfish)",
+				"Cloak Design (BlueSunfish)",
+				"Wing Design (BlueSunfish)"
+			]]
 		],
 	},
+// Lyra
 	{
 		title: ["t", "Lyra"],
 		angles: [
-			["Before the Story (KazuoNT)", "https://copyparty.JustSpirit.dev/Public/Reftek/kzLyra.png"]
+			["Before the Story (KazuoNT)", "https://copyparty.JustSpirit.dev/Public/Reftek/kzLyra.webp"]
 		],
 		angleToggles: [
 			"Full",
 			"Background"
 		],
-		outfits: [
-		],
+		outfits: [],
 		info: [
 			["Character Details", "h"],
 			["Name", "Lyra Arnwood"],
@@ -140,13 +258,18 @@ const characters = [
 			["Height", "165cm"],
 			["Gender", "Female (she/her)"],
 
+			["Artists", "h"],
+			["KazuoNT", "https://vgen.co/KazuoNT"],
+
 			["Extras", "h"],
 			["VSona", "https://vsona.co/lyra-arnwood"],
 			["Playlist", "https://open.spotify.com/playlist/2mnCw9vonVQEFctKxTomE4"],
-			["AO3", "https://archiveofourown.org/works/70562936"]
 
-			["Artists", "h"],
-			["KazuoNT", "https://vgen.co/KazuoNT"]
+			["Appears in", "h"],
+			["Another Starling", "https://archiveofourown.org/works/70562936"],
+
+			["About", "h"],
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
 		],
 		colors: [
 			["ADEBB3", "Eyes"],
@@ -154,15 +277,14 @@ const characters = [
 			["DCA864", "Hair Tips"],
 		],
 	},
+// Haris
 	{
 		title: ["t", "Haris"],
 		angles: [
-			["Haris (NoahEvergreen)", "https://copyparty.JustSpirit.dev/Public/Reftek/egHaris.png"]
+			["Haris (NoahEvergreen)", "https://copyparty.JustSpirit.dev/Public/Reftek/egHaris.webp"]
 		],
-		angleToggles: [
-		],
-		outfits: [
-		],
+		angleToggles: [],
+		outfits: [],
 		info: [
 			["Character Details", "h"],
 			["Name", "Haris"],
@@ -172,27 +294,30 @@ const characters = [
 			["Height", "174cm"],
 			["Gender", "Male (he/him)"],
 
+			["Artists", "h"],
+			["NoahEvergreen", "https://www.youtube.com/@noahevergreen"],
+
 			["Extras", "h"],
 			["Playlist", "https://open.spotify.com/playlist/35Lr1HCcI2w0sTCEk6deaC"],
 
-			["Artists", "h"],
-			["NoahEvergreen", "https://www.youtube.com/@noahevergreen"]
+			["About", "h"],
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
 		],
 		colors: [
 		],
 	},
+// Shpeele
 	{
 		title: ["t", "Shpeele"],
 		angles: [
-			["Shpeele Munch (AthyDrawz)", "https://copyparty.JustSpirit.dev/Public/Reftek/atShpeele.png"],
-			["Shpeele Pose (Noqueno)", "https://copyparty.JustSpirit.dev/Public/Reftek/nqShpeele.png"]
+			["Shpeele Munch (AthyDrawz)", "https://copyparty.JustSpirit.dev/Public/Reftek/atShpeele.webp"],
+			["Shpeele Pose (Noqueno)", "https://copyparty.JustSpirit.dev/Public/Reftek/nqShpeele.webp"]
 		],
 		angleToggles: [
 			"Full",
 			"Background"
 		],
-		outfits: [
-		],
+		outfits: [],
 		info: [
 			["Character Details", "h"],
 			["Name", "Shpeele Bluedot"],
@@ -202,12 +327,15 @@ const characters = [
 			["Height", "148cm"],
 			["Gender", "Female (she/her)"],
 
+			["Artists", "h"],
+			["AthyDrawz", "https://x.com/AthyDrawz"],
+			["Noqueno", "https://x.com/siquesis"],
+
 			["Extras", "h"],
 			["Playlist", "https://open.spotify.com/playlist/6BUwgsd4rOJMUDlsivw32k"],
 
-			["Artists", "h"],
-			["AthyDrawz", "https://x.com/AthyDrawz"],
-			["Noqueno", "https://x.com/siquesis"]
+			["About", "h"],
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
 		],
 		colors: [
 			["", "<===== Body =====>"],
@@ -226,6 +354,37 @@ const characters = [
 			["D8B97D", "Shorts"],
 		],
 	},
+// Selen
+	{
+		title: ["t", "Selen Gatsby"],
+		angles: [
+			["Selen Headshot (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfSelenHeadshot.webp"]
+		],
+		angleToggles: [],
+		outfits: [],
+		info: [
+			["Character Details", "h"],
+			["Name", "Selen"],
+			["Age", "??"],
+			["Birthday", "??/??"],
+			["Race", "Human"],
+			["Height", "???"],
+			["Gender", "Female (she/her)"],
+
+			["Artists", "h"],
+			["BlueSunfish", "https://bluesunfish.carrd.co"],
+
+			["Extras", "h"],
+			["Playlist", "???"],
+
+			["About", "h"],
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
+
+		],
+		colors: [],
+	},
+// Vic
+// Grace
 ]
 
 // ANIMATIONS
