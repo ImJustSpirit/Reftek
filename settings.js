@@ -162,10 +162,7 @@ const characters = [
 				"Part 2 - Full Outfit (BlueSunfish)",
 				"Part 2 - No Scarf (BlueSunfish)"
 			]],
-			["555F7A", "Scarf", [
-				"Part 1 - Full Outfit (BlueSunfish)",
-				"Part 2 - Full Outfit (BlueSunfish)"
-			]],
+// Part 1 Outfit
 			["FFFFFF", "Shirt", [
 				"Part 1 - Full Outfit (BlueSunfish)",
 				"Part 1 - No Scarf (BlueSunfish)",
@@ -180,6 +177,24 @@ const characters = [
 				"Part 1 - Full Outfit (BlueSunfish)",
 				"Part 1 - No Scarf (BlueSunfish)",
 				"Part 1 - No Cloak (BlueSunfish)"
+			]],
+// Part 2 Outfit
+			["5C5C5C", "Shirt", [
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["383642", "Trousers", [
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+			["CD9D55", "Buttons", [
+				"Part 2 - Full Outfit (BlueSunfish)",
+				"Part 2 - No Scarf (BlueSunfish)"
+			]],
+// No Specific Part
+			["555F7A", "Scarf", [
+				"Part 1 - Full Outfit (BlueSunfish)",
+				"Part 2 - Full Outfit (BlueSunfish)"
 			]],
 			["4A3A3A", "Boots", [
 				"Part 1 - Full Outfit (BlueSunfish)",
@@ -216,6 +231,7 @@ const characters = [
 				"Cloak Design (BlueSunfish)",
 				"Wing Design (BlueSunfish)"
 			]],
+			["463337", "Accent", "Wing Design (BlueSunfish)"],
 			["D2CACA", "Light", [
 				"Part 1 - Full Outfit (BlueSunfish)",
 				"Part 1 - No Scarf (BlueSunfish)",
