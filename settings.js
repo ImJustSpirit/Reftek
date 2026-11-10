@@ -1,6 +1,5 @@
 // HELLO! This is the file you are supposed to edit to play with the refsheet.
 
-// TITLES
 // If you don't want the headers to appear, just leave each one as "". The fourth header controls the toggle switch's title
 const headers = [
 	"Works",
@@ -9,33 +8,28 @@ const headers = [
 	"Version"
 ]
 
-// CHARACTERS
-// Add as many characters as you want, separated by curly brackets. All characters must have at least the following parameters: title, angles
+// Character Layout
+//     title:         REQUIRED
+//     angles:        REQUIRED
+//     angleToggles:  Needs more than one value to appear. To add the corresponding variants, upload images with "_[name of the toggle]" appended to their filename.
+//     outfits:
+//     info:
+//     colors:
+
+// For title,                 title: ["t", "{titleText}"]
+// For no title,              title: ["n"]
+// For image titles,          title: ["i", "{imageURL}"]
+
+// For angles/outfits,         ["{imageTitle}", "{imageURL}"]
+
+// For headings,              ["{headingText}", "h"]
+// For unordered list,        ["{headingText}", "l" [{listValues}]]
+// For notes,                 ["{noteText}", "n"]
+// For colors,                ["{hexCode}", "{text}"]
+// For colors by outfit,       ["{hexCode}", "{text}", "{outfitTitle}"]
+// For colors by outfit array, ["{hexCode}", "{text}", ["{outfitTitle}", "{outfitTitle}"]]
+
 const characters = [
-	// TITLE
-	// To use a text title, put "t" as the first value and your desired title as the second.
-	// To use an image title, put "i" as the first value and the path to the image as the second.
-	// If you don't want to use a title, put the first value as "n".
-	// const title = ["i", "https://copyparty.JustSpirit.dev/Public/Reftek/logo.svg"]
-
-	// ANGLES
-	// Display name first, file path second.
-
-	// ANGLE TOGGLES
-	// If there is only one element here it won't appear. To add the corresponding variants, upload images with "_[name of the toggle]" appended to their filename.
-
-	// OUTFITS
-	// Display name first, file path second.
-
-	// INFORMATION
-	// Type of info first, description second.
-	// For headings, Put the heading text as the first value and then put "h" as the second.
-	// For unordered lists, Put the heading text as the first value and then put "l" as the second. Then for a third value, make an array that contains each list item as a separate string.
-	// For notes without labels, put your note as the first value and then put "n" as the second.
-
-	// COLORS 
-	// HEX code first, use case second, and optionally, the outfit third.
-	// For headings, Put the heading text as the first value and then put "h" as the second.
 // Spirit
 	{
 		title: ["t", "Spirit"],
@@ -55,7 +49,7 @@ const characters = [
 			["Name", "Spirit"],
 			["Age", "20"],
 			["Birthday", "02/02"],
-			["Race", "Human"],
+			["Species", "Human"],
 			["Height", "184cm"],
 			["Gender", "Male (he/him)"],
 
@@ -71,7 +65,7 @@ const characters = [
 			["Twitch", "https://twitch.tv/ImJustSpirit"],
 
 			["About", "h"],
-			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
+			["Spirit is the closest thing I have to a representing myself character wise. A self-insert maybe. Not inserted into any particular world or event, he has no backstory or narrative, but he is not me. He is his own individual, just one I share many characteristics with.", "n"]
 		],
 		colors: [
 		],
@@ -102,7 +96,7 @@ const characters = [
 			["Name", "Zeuzera"],
 			["Age", "20"],
 			["Birthday", "??/??"],
-			["Race", "Mottlefolk"],
+			["Species", "Mottlefolk"],
 			["Height", "50cm"],
 			["Gender", "Male (he/him)"],
 
@@ -117,7 +111,7 @@ const characters = [
 			["Fragments SMP", "https://www.youtube.com/playlist?list=PLvvSNqZrm3ls8RWb0IAV-mwRMQxFCy__K"],
 
 			["About", "h"],
-			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
+			["Zeuzera is a young mottlefolk who has always had a fascination with magic, to the point he followed it through his entire academic life. Years of work eventually earned him an apprenticeship at a well-known atelier, one where he was made to handle endless paperwork and never allowed to learn any magic of his own. Years in, while flying home after hours of overwork, he finds himself plummeting out of the sky into an unfamiliar world.", "n"]
 		],
 		colors: [
 			["", "<===== Body =====>", [
@@ -271,6 +265,7 @@ const characters = [
 			["Name", "Lyra Arnwood"],
 			["Age", "16"],
 			["Birthday", "29/08"],
+			["Species", "Human"],
 			["Height", "165cm"],
 			["Gender", "Female (she/her)"],
 
@@ -306,7 +301,7 @@ const characters = [
 			["Name", "Haris"],
 			["Age", "28"],
 			["Birthday", "??/??"],
-			["Race", "Half-Zombie"],
+			["Species", "Half-Zombie"],
 			["Height", "174cm"],
 			["Gender", "Male (he/him)"],
 
@@ -317,7 +312,7 @@ const characters = [
 			["Playlist", "https://open.spotify.com/playlist/35Lr1HCcI2w0sTCEk6deaC"],
 
 			["About", "h"],
-			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
+			["Human male fighter but you give him a ton of feats and then kill him so he can be resurrected as a half-undead. Yeah, that's Haris. He's a fighter who hails from a wandering tribe located on the windswept plains of Farym. He has spent the last few years wandering the land, in search of a final name (last name basically). In the tribe, final names are awarded as a sign of completing a great feat so few have them and they're not passed through families. Haris has been travelling and offering his services as a bodyguard for those travelling the open road. While he has completed many quests, becoming quite seasoned for his age, he has yet to complete anything he deems worthy to return to his tribe about.", "n"]
 		],
 		colors: [
 		],
@@ -339,7 +334,7 @@ const characters = [
 			["Name", "Shpeele Bluedot"],
 			["Age", "16"],
 			["Birthday", "??/??"],
-			["Race", "Hitsujimimi"],
+			["Species", "Hitsujimimi"],
 			["Height", "148cm"],
 			["Gender", "Female (she/her)"],
 
@@ -351,7 +346,7 @@ const characters = [
 			["Playlist", "https://open.spotify.com/playlist/6BUwgsd4rOJMUDlsivw32k"],
 
 			["About", "h"],
-			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
+			["I made Shpeele for a D&D campaign a long time ago which never ended up going anywhere and she's yet to be re-homed. She's a ranger warlock multiclass and he patron is the 'Wolf in Sheep's Clothing' an imprisoned patron who decided their best bet at freedom was turning a sheep into a human and giving them a matching lifespan.", "n"]
 		],
 		colors: [
 			["", "<===== Body =====>"],
@@ -383,7 +378,7 @@ const characters = [
 			["Name", "Selen"],
 			["Age", "??"],
 			["Birthday", "??/??"],
-			["Race", "Human"],
+			["Species", "Human"],
 			["Height", "???"],
 			["Gender", "Female (she/her)"],
 

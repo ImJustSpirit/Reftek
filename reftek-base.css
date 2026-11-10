@@ -9,10 +9,10 @@
 
     /* Sections */
     --bg-trans: rgba(0,0,0,0.0);
-    --shadow-x: 0px;
-    --shadow-y: 0px;
+    --shadow-x: 4px;
+    --shadow-y: 4px;
     --shadow-blur: 0px;
-    --shadow-color: rgba(0,0,0,0.2);
+    --shadow-color: rgba(235, 219, 178, 0.4);
 
     /* Section headers */
     --header-bg: #bdae93;
