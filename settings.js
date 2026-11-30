@@ -104,6 +104,7 @@ const characters = [
 			["BlueSunfish", "https://bluesunfish.carrd.co"],
 
 			["Extras", "h"],
+			["Links", "h"],
 			["Pinterest Board", "https://pin.it/nv0Y5Np1X"],
 			["Playlist", "https://open.spotify.com/playlist/2C73i71ZL5NiNXsBFohWCO"],
 
@@ -111,7 +112,7 @@ const characters = [
 			["Fragments SMP", "https://www.youtube.com/playlist?list=PLvvSNqZrm3ls8RWb0IAV-mwRMQxFCy__K"],
 
 			["About", "h"],
-			["Zeuzera is a young mottlefolk who has always had a fascination with magic, to the point he followed it through his entire academic life. Years of work eventually earned him an apprenticeship at a well-known atelier, one where he was made to handle endless paperwork and never allowed to learn any magic of his own. Years in, while flying home after hours of overwork, he finds himself plummeting out of the sky into an unfamiliar world.", "n"]
+			["Zeuzera is a young mottlefolk who has always had a fascination with magic, to the point he followed it through his entire academic life. Years of work eventually earned him an apprenticeship at a well-known atelier, one where he was made to handle endless paperwork and never allowed to learn any magic of his own. Years in, while flying home after hours of overwork, he finds himself plummeting out of the sky into an unfamiliar world.", "n"],
 		],
 		colors: [
 			["", "<===== Body =====>", [
@@ -376,10 +377,10 @@ const characters = [
 		info: [
 			["Character Details", "h"],
 			["Name", "Selen"],
-			["Age", "??"],
+			["Age", "28"],
 			["Birthday", "??/??"],
 			["Species", "Human"],
-			["Height", "???"],
+			["Height", "188cm"],
 			["Gender", "Female (she/her)"],
 
 			["Artists", "h"],
@@ -390,7 +391,6 @@ const characters = [
 
 			["About", "h"],
 			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
-
 		],
 		colors: [],
 	},
