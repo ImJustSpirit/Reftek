@@ -16,18 +16,21 @@ const headers = [
 //     info:
 //     colors:
 
-// For title,                 title: ["t", "{titleText}"]
-// For no title,              title: ["n"]
-// For image titles,          title: ["i", "{imageURL}"]
+// For title,                  title: ["t", "{titleText}"]
+// For no title,               title: ["n"]
+// For image titles,           title: ["i", "{imageURL}"]
 
 // For angles/outfits,         ["{imageTitle}", "{imageURL}"]
 
-// For headings,              ["{headingText}", "h"]
-// For unordered list,        ["{headingText}", "l" [{listValues}]]
-// For notes,                 ["{noteText}", "n"]
-// For colors,                ["{hexCode}", "{text}"]
+// For headings,               ["{headingText}", "h"]
+// For unordered list,         ["{headingText}", "l" [{listValues}]]
+// For notes,                  ["{noteText}", "n"]
+// For colors,                 ["{hexCode}", "{text}"]
 // For colors by outfit,       ["{hexCode}", "{text}", "{outfitTitle}"]
 // For colors by outfit array, ["{hexCode}", "{text}", ["{outfitTitle}", "{outfitTitle}"]]
+// For centered notes,         ["{noteText}", "c"]
+// For percentage bars,        [{percentage}, "b"],
+// For named percentage bars,  ["{headingText}", {percentage}, "s"],
 
 const characters = [
 // Spirit
@@ -103,7 +106,6 @@ const characters = [
 			["Artists", "h"],
 			["BlueSunfish", "https://bluesunfish.carrd.co"],
 
-			["Extras", "h"],
 			["Links", "h"],
 			["Pinterest Board", "https://pin.it/nv0Y5Np1X"],
 			["Playlist", "https://open.spotify.com/playlist/2C73i71ZL5NiNXsBFohWCO"],
@@ -113,6 +115,20 @@ const characters = [
 
 			["About", "h"],
 			["Zeuzera is a young mottlefolk who has always had a fascination with magic, to the point he followed it through his entire academic life. Years of work eventually earned him an apprenticeship at a well-known atelier, one where he was made to handle endless paperwork and never allowed to learn any magic of his own. Years in, while flying home after hours of overwork, he finds himself plummeting out of the sky into an unfamiliar world.", "n"],
+			
+			["Extras", "h"],
+			["Sexuality", "??"],
+			["Relationship", "Single"],  
+			["I am Selfless > I am Selfish", "c"],
+			[38, "b"],
+			["I am always Wrong > I am always Right", "c"],
+			[64, "b"],
+			["I Conform > I Rebel", "c"],
+			[10, "b"],
+			["My potential is Little > My potential is Great", "c"],
+			[78, "b"],
+			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+			[43, "b"],
 		],
 		colors: [
 			["", "<===== Body =====>", [
