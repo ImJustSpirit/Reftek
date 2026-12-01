@@ -4,9 +4,14 @@
 const headers = [
 	"Works",
 	"Outfits",
-	"Data",
+	"Information",
 	"Version"
 ]
+
+const barLength = 25;        // Sets how many squares long any percentage bars are.
+const showPercentage = true; // If percentage is shown
+const percentageLeft = "〔";  // Decoration left of percentage
+const percentageRight = "〕"; // Decoration right of percentage
 
 // Character Layout
 //     title:         REQUIRED
@@ -59,7 +64,7 @@ const characters = [
 			["Artists", "h"],
 			["BlueSunfish", "https://bluesunfish.carrd.co"],
 
-			["Extras", "h"],
+			["Links", "h"],
 			["Pinterest Board", "https://pin.it/iTCcUO1oE"],
 			["Playlist", "https://open.spotify.com/playlist/4cgUQeUmxqwmY4ttJ59GqF"],
 
@@ -68,7 +73,22 @@ const characters = [
 			["Twitch", "https://twitch.tv/ImJustSpirit"],
 
 			["About", "h"],
-			["Spirit is the closest thing I have to a representing myself character wise. A self-insert maybe. Not inserted into any particular world or event, he has no backstory or narrative, but he is not me. He is his own individual, just one I share many characteristics with.", "n"]
+			["Spirit is the closest thing I have to a representing myself character wise. A self-insert maybe. Not inserted into any particular world or event, he has no backstory or narrative, but he is not me. He is his own individual, just one I share many characteristics with.", "n"],
+		
+			["Extras", "h"],
+			["Sexuality", "Straight"],
+			["Relationship", "Single"],
+			["Importance", "Main Character"],
+			["I am Selfless > I am Selfish", "c"],
+			[74, "b"],
+			["I am always Wrong > I am always Right", "c"],
+			[82, "b"],
+			["I Conform > I Rebel", "c"],
+			[44, "b"],
+			["My potential is Little > My potential is Great", "c"],
+			[70, "b"],
+			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+			[35, "b"]
 		],
 		colors: [
 		],
@@ -118,7 +138,8 @@ const characters = [
 			
 			["Extras", "h"],
 			["Sexuality", "??"],
-			["Relationship", "Single"],  
+			["Relationship", "Single"],
+			["Importance", "Main Character"],
 			["I am Selfless > I am Selfish", "c"],
 			[38, "b"],
 			["I am always Wrong > I am always Right", "c"],
@@ -128,7 +149,7 @@ const characters = [
 			["My potential is Little > My potential is Great", "c"],
 			[78, "b"],
 			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
-			[43, "b"],
+			[43, "b"]
 		],
 		colors: [
 			["", "<===== Body =====>", [
@@ -289,7 +310,7 @@ const characters = [
 			["Artists", "h"],
 			["KazuoNT", "https://vgen.co/KazuoNT"],
 
-			["Extras", "h"],
+			["Links", "h"],
 			["VSona", "https://vsona.co/lyra-arnwood"],
 			["Playlist", "https://open.spotify.com/playlist/2mnCw9vonVQEFctKxTomE4"],
 
@@ -297,7 +318,22 @@ const characters = [
 			["Another Starling", "https://archiveofourown.org/works/70562936"],
 
 			["About", "h"],
-			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"],
+
+			["Extras", "h"],
+			["Sexuality", "Straight"],
+			["Relationship", "Single"],
+			["Importance", "Main Character"],
+			["I am Selfless > I am Selfish", "c"],
+			[92, "b"],
+			["I am always Wrong > I am always Right", "c"],
+			[86, "b"],
+			["I Conform > I Rebel", "c"],
+			[83, "b"],
+			["My potential is Little > My potential is Great", "c"],
+			[90, "b"],
+			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+			[24, "b"]
 		],
 		colors: [
 			["ADEBB3", "Eyes"],
@@ -325,11 +361,26 @@ const characters = [
 			["Artists", "h"],
 			["NoahEvergreen", "https://www.youtube.com/@noahevergreen"],
 
-			["Extras", "h"],
+			["Links", "h"],
 			["Playlist", "https://open.spotify.com/playlist/35Lr1HCcI2w0sTCEk6deaC"],
 
 			["About", "h"],
-			["Human male fighter but you give him a ton of feats and then kill him so he can be resurrected as a half-undead. Yeah, that's Haris. He's a fighter who hails from a wandering tribe located on the windswept plains of Farym. He has spent the last few years wandering the land, in search of a final name (last name basically). In the tribe, final names are awarded as a sign of completing a great feat so few have them and they're not passed through families. Haris has been travelling and offering his services as a bodyguard for those travelling the open road. While he has completed many quests, becoming quite seasoned for his age, he has yet to complete anything he deems worthy to return to his tribe about.", "n"]
+			["Human male fighter but you give him a ton of feats and then kill him so he can be resurrected as a half-undead. Yeah, that's Haris. He's a fighter who hails from a wandering tribe located on the windswept plains of Farym. He has spent the last few years wandering the land, in search of a final name (last name basically). In the tribe, final names are awarded as a sign of completing a great feat so few have them and they're not passed through families. Haris has been travelling and offering his services as a bodyguard for those travelling the open road. While he has completed many quests, becoming quite seasoned for his age, he has yet to complete anything he deems worthy to return to his tribe about.", "n"],
+
+			["Extras", "h"],
+			["Sexuality", "Straight"],
+			["Relationship", "??"],
+			["Importance", "Main Character"],
+			["I am Selfless > I am Selfish", "c"],
+			[23, "b"],
+			["I am always Wrong > I am always Right", "c"],
+			[65, "b"],
+			["I Conform > I Rebel", "c"],
+			[73, "b"],
+			["My potential is Little > My potential is Great", "c"],
+			[84, "b"],
+			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+			[52, "b"]
 		],
 		colors: [
 		],
@@ -359,11 +410,26 @@ const characters = [
 			["AthyDrawz", "https://x.com/AthyDrawz"],
 			["Noqueno", "https://x.com/siquesis"],
 
-			["Extras", "h"],
+			["Links", "h"],
 			["Playlist", "https://open.spotify.com/playlist/6BUwgsd4rOJMUDlsivw32k"],
 
 			["About", "h"],
-			["I made Shpeele for a D&D campaign a long time ago which never ended up going anywhere and she's yet to be re-homed. She's a ranger warlock multiclass and he patron is the 'Wolf in Sheep's Clothing' an imprisoned patron who decided their best bet at freedom was turning a sheep into a human and giving them a matching lifespan.", "n"]
+			["I made Shpeele for a D&D campaign a long time ago which never ended up going anywhere and she's yet to be re-homed. She's a ranger warlock multiclass and he patron is the 'Wolf in Sheep's Clothing' an imprisoned patron who decided their best bet at freedom was turning a sheep into a human and giving them a matching lifespan.", "n"],
+		
+			["Extras", "h"],
+			["Sexuality", "Aroace"],
+			["Relationship", "Single"],
+			["Importance", "Main Character"],
+			["I am Selfless > I am Selfish", "c"],
+			[94, "b"],
+			["I am always Wrong > I am always Right", "c"],
+			[39, "b"],
+			["I Conform > I Rebel", "c"],
+			[68, "b"],
+			["My potential is Little > My potential is Great", "c"],
+			[41, "b"],
+			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+			[76, "b"]
 		],
 		colors: [
 			["", "<===== Body =====>"],
@@ -402,11 +468,26 @@ const characters = [
 			["Artists", "h"],
 			["BlueSunfish", "https://bluesunfish.carrd.co"],
 
-			["Extras", "h"],
+			["Links", "h"],
 			["Playlist", "???"],
 
 			["About", "h"],
-			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"]
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"],
+
+			["Extras", "h"],
+			["Sexuality", "Pansexual"],
+			["Relationship", "Poly"],
+			["Importance", "Main Character"],
+			["I am Selfless > I am Selfish", "c"],
+			[37, "b"],
+			["I am always Wrong > I am always Right", "c"],
+			[74, "b"],
+			["I Conform > I Rebel", "c"],
+			[32, "b"],
+			["My potential is Little > My potential is Great", "c"],
+			[64, "b"],
+			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+			[85, "b"]
 		],
 		colors: [],
 	},
