@@ -27,6 +27,8 @@ const percentageRight = "〕"; // Decoration right of percentage
 
 // For angles/outfits,         ["{imageTitle}", "{imageURL}"]
 
+// For profiles,               ["p", "{profileTitle}", [{normalInfoBlocks}]]
+// For image profile covers,   ["i", "{imageURL}", [{normalInfoBlocks}]]
 // For headings,               ["{headingText}", "h"]
 // For unordered list,         ["{headingText}", "l" [{listValues}]]
 // For notes,                  ["{noteText}", "n"]
@@ -115,41 +117,80 @@ const characters = [
 			["Wing Design (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraWingDesign.webp"]
 		],
 		info: [
-			["Character Details", "h"],
-			["Name", "Zeuzera"],
-			["Age", "20"],
-			["Birthday", "??/??"],
-			["Species", "Mottlefolk"],
-			["Height", "50cm"],
-			["Gender", "Male (he/him)"],
+			["p", "Act 1", [
+				["Character Details", "h"],
+				["Name", "Zeuzera"],
+				["Age", "20"],
+				["Birthday", "??/??"],
+				["Species", "Mottlefolk"],
+				["Height", "50cm"],
+				["Gender", "Male (he/him)"],
 
-			["Artists", "h"],
-			["BlueSunfish", "https://bluesunfish.carrd.co"],
+				["Artists", "h"],
+				["BlueSunfish", "https://bluesunfish.carrd.co"],
 
-			["Links", "h"],
-			["Pinterest Board", "https://pin.it/nv0Y5Np1X"],
-			["Playlist", "https://open.spotify.com/playlist/2C73i71ZL5NiNXsBFohWCO"],
+				["Links", "h"],
+				["Pinterest Board", "https://pin.it/nv0Y5Np1X"],
+				["Playlist", "https://open.spotify.com/playlist/2C73i71ZL5NiNXsBFohWCO"],
 
-			["Appears in", "h"],
-			["Fragments SMP", "https://www.youtube.com/playlist?list=PLvvSNqZrm3ls8RWb0IAV-mwRMQxFCy__K"],
+				["Appears in", "h"],
+				["Fragments SMP", "https://www.youtube.com/playlist?list=PLvvSNqZrm3ls8RWb0IAV-mwRMQxFCy__K"],
 
-			["About", "h"],
-			["Zeuzera is a young mottlefolk who has always had a fascination with magic, to the point he followed it through his entire academic life. Years of work eventually earned him an apprenticeship at a well-known atelier, one where he was made to handle endless paperwork and never allowed to learn any magic of his own. Years in, while flying home after hours of overwork, he finds himself plummeting out of the sky into an unfamiliar world.", "n"],
-			
-			["Extras", "h"],
-			["Sexuality", "??"],
-			["Relationship", "Single"],
-			["Importance", "Main Character"],
-			["I am Selfless > I am Selfish", "c"],
-			[38, "b"],
-			["I am always Wrong > I am always Right", "c"],
-			[64, "b"],
-			["I Conform > I Rebel", "c"],
-			[10, "b"],
-			["My potential is Little > My potential is Great", "c"],
-			[78, "b"],
-			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
-			[43, "b"]
+				["About", "h"],
+				["Zeuzera is a young mottlefolk who has always had a fascination with magic, to the point he followed it through his entire academic life. Years of work eventually earned him an apprenticeship at a well-known atelier, one where he was made to handle endless paperwork and never allowed to learn any magic of his own. Years in, while flying home after hours of overwork, he finds himself plummeting out of the sky into an unfamiliar world.", "n"],
+				
+				["Extras", "h"],
+				["Sexuality", "??"],
+				["Relationship", "Single"],
+				["Importance", "Main Character"],
+				["I am Selfless > I am Selfish", "c"],
+				[38, "b"],
+				["I am always Wrong > I am always Right", "c"],
+				[64, "b"],
+				["I Conform > I Rebel", "c"],
+				[10, "b"],
+				["My potential is Little > My potential is Great", "c"],
+				[53, "b"],
+				["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+				[43, "b"]
+			]],
+			["p", "Act 2", [
+				["Character Details", "h"],
+				["Name", "Zeuzera"],
+				["Age", "21"],
+				["Birthday", "??/??"],
+				["Species", "Mottlefolk"],
+				["Height", "50cm"],
+				["Gender", "Male (he/him)"],
+
+				["Artists", "h"],
+				["BlueSunfish", "https://bluesunfish.carrd.co"],
+
+				["Links", "h"],
+				["Pinterest Board", "https://pin.it/nv0Y5Np1X"],
+				["Playlist", "https://open.spotify.com/playlist/2C73i71ZL5NiNXsBFohWCO"],
+
+				["Appears in", "h"],
+				["Fragments SMP", "https://www.youtube.com/playlist?list=PLvvSNqZrm3ls8RWb0IAV-mwRMQxFCy__K"],
+
+				["About", "h"],
+				["I NEED TO WRITE THE ABOUT RAHHHHH", "n"],
+				
+				["Extras", "h"],
+				["Sexuality", "??"],
+				["Relationship", "Single"],
+				["Importance", "Main Character"],
+				["I am Selfless > I am Selfish", "c"],
+				[68, "b"],
+				["I am always Wrong > I am always Right", "c"],
+				[75, "b"],
+				["I Conform > I Rebel", "c"],
+				[30, "b"],
+				["My potential is Little > My potential is Great", "c"],
+				[78, "b"],
+				["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+				[58, "b"]
+			]]
 		],
 		colors: [
 			["", "<===== Body =====>", [
