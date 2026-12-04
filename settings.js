@@ -21,23 +21,30 @@ const percentageRight = "〕"; // Decoration right of percentage
 //     info:
 //     colors:
 
+// NOTE on angle toggles:
+// While you can have spaces in your angle toggles, please make sure the files don't.
+// e.g. "Final Sketch" > _FinalSketch
+
 // For title,                  title: ["t", "{titleText}"]
 // For no title,               title: ["n"]
 // For image titles,           title: ["i", "{imageURL}"]
 
 // For angles/outfits,         ["{imageTitle}", "{imageURL}"]
+// For angles with toggles,    ["{imageTitle}", "{imageURL}", [{angleToggles}]]
+// NOTE: If you want to set unique toggles per angle then >> angleToggle: ["Individual"]
 
 // For profiles,               ["p", "{profileTitle}", [{normalInfoBlocks}]]
 // For image profile covers,   ["i", "{imageURL}", [{normalInfoBlocks}]]
 // For headings,               ["{headingText}", "h"]
 // For unordered list,         ["{headingText}", "l" [{listValues}]]
 // For notes,                  ["{noteText}", "n"]
+// For centered notes,         ["{noteText}", "c"]
+// For percentage bars,        [{percentageNumber}, "b"],
+// For named percentage bars,  ["{headingText}", {percentage}, "s"],
+
 // For colors,                 ["{hexCode}", "{text}"]
 // For colors by outfit,       ["{hexCode}", "{text}", "{outfitTitle}"]
-// For colors by outfit array, ["{hexCode}", "{text}", ["{outfitTitle}", "{outfitTitle}"]]
-// For centered notes,         ["{noteText}", "c"]
-// For percentage bars,        [{percentage}, "b"],
-// For named percentage bars,  ["{headingText}", {percentage}, "s"],
+// For colors by outfit array, ["{hexCode}", "{text}", [{outfitTitles}]]
 
 const characters = [
 // Spirit
@@ -99,14 +106,11 @@ const characters = [
 	{
 		title: ["t", "Zeuzera"],
 		angles: [
-			["Zeuzera Falling (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraFall.webp"],
-			["Zeuzera Tree (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraTree.webp"],
+			["Zeuzera Falling (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraFall.webp", ["Full", "Sketch"]],
+			["Zeuzera Tree (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraTree.webp", ["Full", "Sketch"]],
 			["Zeuzera Headshot (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraHeadshot.webp"]
 		],
-		angleToggles: [
-			"Full",
-			"Sketch"
-		],
+		angleToggles: ["Individual"],
 		outfits: [
 			["Part 1 - Full Outfit (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1FullOutfit.webp"],
 			["Part 1 - No Scarf (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfZeuzeraConceptP1NoScarf.webp"],
@@ -335,7 +339,7 @@ const characters = [
 			["Before the Story (KazuoNT)", "https://copyparty.JustSpirit.dev/Public/Reftek/kzLyra.webp"]
 		],
 		angleToggles: [
-			"Full",
+			"Character",
 			"Background"
 		],
 		outfits: [],
@@ -434,7 +438,7 @@ const characters = [
 			["Shpeele Pose (Noqueno)", "https://copyparty.JustSpirit.dev/Public/Reftek/nqShpeele.webp"]
 		],
 		angleToggles: [
-			"Full",
+			"Character",
 			"Background"
 		],
 		outfits: [],
@@ -532,8 +536,100 @@ const characters = [
 		],
 		colors: [],
 	},
-// Vic
 // Grace
+	{
+		title: ["t", "Grace"],
+		angles: [
+			["Grace Fullbody (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfGraceFullbody.webp", ["Final", "Sketch", "Final Design", "Design Test"]]
+		],
+		angleToggles: ["Individual"],
+		outfits: [],
+		info: [
+			["Character Details", "h"],
+			["Name", "Grace"],
+			["Age", "25"],
+			["Birthday", "??/??"],
+			["Species", "Human"],
+			["Height", "162cm"],
+			["Gender", "Female (she/her)"],
+
+			["Artists", "h"],
+			["BlueSunfish", "https://bluesunfish.carrd.co"],
+
+			["Links", "h"],
+			["Playlist", "???"],
+
+			["Appears in", "h"],
+			["Fell into a Heap", "https://archiveofourown.org/works/76907281"],
+			["Grandeur", "https://www.youtube.com/playlist?list=PLOnViPJIERso"],
+
+			["About", "h"],
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"],
+
+			["Extras", "h"],
+			["Sexuality", "??"],
+			["Relationship", "??"],
+			["Importance", "Side Character"],
+			["I am Selfless > I am Selfish", "c"],
+			[14, "b"],
+			["I am always Wrong > I am always Right", "c"],
+			[46, "b"],
+			["I Conform > I Rebel", "c"],
+			[31, "b"],
+			["My potential is Little > My potential is Great", "c"],
+			[39, "b"],
+			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+			[50, "b"]
+		],
+		colors: [],
+	},
+// Vic
+	{
+		title: ["t", "Vic"],
+		angles: [
+			["Vic Fullbody (BlueSunfish)", "https://copyparty.JustSpirit.dev/Public/Reftek/bfVicFullbody.webp", ["Final", "Sketch", "Final Design", "Design Test"]]
+		],
+		angleToggles: ["Individual"],
+		outfits: [],
+		info: [
+			["Character Details", "h"],
+			["Name", "Vic"],
+			["Age", "22"],
+			["Birthday", "??/??"],
+			["Species", "Human"],
+			["Height", "191cm"],
+			["Gender", "Female (she/her)"],
+
+			["Artists", "h"],
+			["BlueSunfish", "https://bluesunfish.carrd.co"],
+
+			["Links", "h"],
+			["Playlist", "???"],
+
+			["Appears in", "h"],
+			["Fell into a Heap", "https://archiveofourown.org/works/76907281"],
+			["Grandeur", "https://www.youtube.com/playlist?list=PLOnViPJIERso"],
+
+			["About", "h"],
+			["I NEED TO WRITE THE ABOUT RAHHHHH", "n"],
+
+			["Extras", "h"],
+			["Sexuality", "??"],
+			["Relationship", "??"],
+			["Importance", "Side Character"],
+			["I am Selfless > I am Selfish", "c"],
+			[26, "b"],
+			["I am always Wrong > I am always Right", "c"],
+			[82, "b"],
+			["I Conform > I Rebel", "c"],
+			[12, "b"],
+			["My potential is Little > My potential is Great", "c"],
+			[67, "b"],
+			["My potential is Unfulfilled > My potential is Fulfilled", "c"],
+			[83, "b"]
+		],
+		colors: [],
+	},
 ]
 
 // ANIMATIONS
@@ -553,4 +649,4 @@ const options = {
 };
 
 // ADVANCED
-const preloadAssets = true
+const preloadAssets = false
