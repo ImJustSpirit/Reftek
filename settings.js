@@ -8,6 +8,9 @@ const headers = [
 	"Version"
 ]
 
+// Set this ig you want an image to appear if one can't be found.
+const noImageImage = "https://copyparty.JustSpirit.dev/Public/Reftek/NotFound.webp";
+
 const barLength = 25;        // Sets how many squares long any percentage bars are.
 const showPercentage = true; // If percentage is shown
 const percentageLeft = "〔";  // Decoration left of percentage
@@ -336,12 +339,10 @@ const characters = [
 	{
 		title: ["t", "Lyra"],
 		angles: [
-			["Before the Story (KazuoNT)", "https://copyparty.JustSpirit.dev/Public/Reftek/kzLyra.webp"]
+			["Before the Story (KazuoNT)", "https://copyparty.JustSpirit.dev/Public/Reftek/kzLyra.webp", ["Character", "Background"]],
+			["Christmas Date (Chen)", "https://copyparty.JustSpirit.dev/Public/Reftek/chLyraDate.png", ["Full", "No Background"]]
 		],
-		angleToggles: [
-			"Character",
-			"Background"
-		],
+		angleToggles: ["Individual"],
 		outfits: [],
 		info: [
 			["Character Details", "h"],
@@ -354,6 +355,7 @@ const characters = [
 
 			["Artists", "h"],
 			["KazuoNT", "https://vgen.co/KazuoNT"],
+			["Chen", "https://vgen.co/Chen_5"],
 
 			["Links", "h"],
 			["VSona", "https://vsona.co/lyra-arnwood"],
@@ -435,12 +437,9 @@ const characters = [
 		title: ["t", "Shpeele"],
 		angles: [
 			["Shpeele Munch (AthyDrawz)", "https://copyparty.JustSpirit.dev/Public/Reftek/atShpeele.webp"],
-			["Shpeele Pose (Noqueno)", "https://copyparty.JustSpirit.dev/Public/Reftek/nqShpeele.webp"]
+			["Shpeele Pose (Noqueno)", "https://copyparty.JustSpirit.dev/Public/Reftek/nqShpeele.webp", ["Character", "Background"]]
 		],
-		angleToggles: [
-			"Character",
-			"Background"
-		],
+		angleToggles: ["Individual"],
 		outfits: [],
 		info: [
 			["Character Details", "h"],
